@@ -234,11 +234,7 @@ See [backend/README.md](backend/README.md).
 
 The detailed milestone list is in [docs/CHECKLIST.md](docs/CHECKLIST.md).
 
-## Team
+## Author
 
-Built for the Smart India Hackathon (SIH26089) by **Ayush Singh** and **Rishav Rihalia**.
+Built for the Smart India Hackathon (SIH26089) by **Ayush Singh**.
 
-## License
-
-No open-source license has been chosen yet, so all rights are reserved by the authors.
-Third-party notices for bundled assets are in [docs/licenses](docs/licenses).
