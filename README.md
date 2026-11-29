@@ -123,7 +123,7 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 ```
 app/                 Application, MainActivity, navigation shells, Razorpay checkout bridge
 core/
-  common/            Shared result and error types
+  common/            Results and errors, dispatchers, time, validation
   model/             Domain models (pure Kotlin)
   data/              Repositories, Retrofit API, offline-first caching
   database/          Room database, DAOs, migrations
