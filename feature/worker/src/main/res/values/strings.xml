@@ -1,33 +1,33 @@
 <resources>
     <!-- Worker home (Jobs tab) -->
     <string name="worker_home_title">Jobs</string>
-    <string name="worker_home_error_title">Couldn\'t load your worker profile</string>
-    <string name="worker_setup_title">Set up your worker profile</string>
-    <string name="worker_setup_body">Tell customers what you do and what you charge. Then add an ID so the cooperative can verify you.</string>
+    <string name="worker_home_error_title">Couldn\'t load your technician profile</string>
+    <string name="worker_setup_title">Set up your technician profile</string>
+    <string name="worker_setup_body">Tell students what you do and what you charge. Then add an ID so the warden can verify you.</string>
     <string name="worker_setup_action">Set up profile</string>
     <string name="worker_verify_needed_title">Add your ID to get verified</string>
-    <string name="worker_verify_needed_body">Customers can only find you after the cooperative checks your identity.</string>
+    <string name="worker_verify_needed_body">Students can only find you after the warden checks your identity.</string>
     <string name="worker_verify_needed_action">Add ID</string>
     <string name="worker_verify_pending_title">Verification in progress</string>
-    <string name="worker_verify_pending_body">The cooperative is checking your ID. This page updates by itself.</string>
+    <string name="worker_verify_pending_body">The warden is checking your ID. This page updates by itself.</string>
     <string name="worker_verify_rejected_title">Verification unsuccessful</string>
     <string name="worker_verify_rejected_body">Please submit a clear photo of a valid ID.</string>
     <string name="worker_verified_title">You\'re verified</string>
-    <string name="worker_verified_body">Customers can now find and book you.</string>
+    <string name="worker_verified_body">Students can now find you and send you complaints.</string>
     <string name="worker_accepting_jobs">Accepting jobs</string>
-    <string name="worker_accepting_jobs_on">Customers see you as available.</string>
-    <string name="worker_accepting_jobs_off">You\'re shown as busy. You can still be booked for later days.</string>
+    <string name="worker_accepting_jobs_on">Students see you as available.</string>
+    <string name="worker_accepting_jobs_off">You\'re shown as busy. You can still get complaints for later days.</string>
     <string name="worker_edit_profile">Edit profile and prices</string>
     <string name="worker_no_jobs_title">No job requests yet</string>
-    <string name="worker_no_jobs_message">New requests from customers will appear here.</string>
+    <string name="worker_no_jobs_message">New requests from students will appear here.</string>
 
     <!-- Worker profile form -->
-    <string name="worker_form_setup_title">Your worker profile</string>
+    <string name="worker_form_setup_title">Your technician profile</string>
     <string name="worker_form_edit_title">Edit profile</string>
     <string name="worker_form_categories">What kind of work do you do?</string>
     <string name="worker_form_categories_error">Choose 1 to 4 kinds of work.</string>
     <string name="worker_form_services">Services and starting prices</string>
-    <string name="worker_form_services_hint">Customers see these prices. The final price is agreed before work begins.</string>
+    <string name="worker_form_services_hint">Students see these prices. The final price is agreed before work begins.</string>
     <string name="worker_form_service_name">Service</string>
     <string name="worker_form_service_name_placeholder">e.g. Fan installation</string>
     <string name="worker_form_service_price">Price (₹)</string>
@@ -52,7 +52,7 @@
 
     <!-- ID verification -->
     <string name="worker_id_title">Verify your identity</string>
-    <string name="worker_id_intro">Add a clear photo of one ID. The cooperative uses it only to confirm who you are.</string>
+    <string name="worker_id_intro">Add a clear photo of one ID. The warden uses it only to confirm who you are.</string>
     <string name="worker_id_type">Which ID?</string>
     <string name="worker_id_aadhaar">Aadhaar card</string>
     <string name="worker_id_voter">Voter ID</string>
@@ -67,14 +67,14 @@
     <string name="worker_id_submitted">ID submitted for verification</string>
     <string name="worker_id_error_photo">We couldn\'t read that photo. Please choose it again.</string>
     <string name="worker_id_error_too_large">That photo is too large. Please choose one under 10 MB.</string>
-    <string name="worker_id_error_profile">Please save your worker profile first.</string>
+    <string name="worker_id_error_profile">Please save your technician profile first.</string>
 
     <!-- Jobs on the home tab -->
     <string name="worker_section_requests">New requests</string>
     <string name="worker_section_active">In progress</string>
     <string name="worker_section_upcoming">Coming up</string>
     <string name="worker_accept">Accept</string>
-    <string name="worker_customer_unknown">Customer</string>
+    <string name="worker_customer_unknown">Student</string>
 
     <!-- Job detail -->
     <string name="worker_job_title">Job %1$s</string>
@@ -83,10 +83,10 @@
     <string name="worker_job_en_route">On your way to %1$s</string>
     <string name="worker_job_in_progress">Job in progress</string>
     <string name="worker_job_completed">Job completed</string>
-    <string name="worker_job_cancelled">The customer cancelled this booking</string>
+    <string name="worker_job_cancelled">The student cancelled this complaint</string>
     <string name="worker_job_rejected">You declined this request</string>
     <string name="worker_job_expired">This request expired</string>
-    <string name="worker_job_customer">Customer</string>
+    <string name="worker_job_customer">Student</string>
     <string name="worker_job_service">Service</string>
     <string name="worker_job_price">Price</string>
     <string name="worker_job_when">When</string>
@@ -98,17 +98,17 @@
     <string name="worker_job_complete">Mark as completed</string>
     <string name="worker_job_earned">You earned %1$s for this job</string>
     <string name="worker_decline_confirm_title">Decline this request?</string>
-    <string name="worker_decline_confirm_body">%1$s will be told you can\'t take it, so they can book someone else.</string>
+    <string name="worker_decline_confirm_body">%1$s will be told you can\'t take it, so they can choose someone else.</string>
     <string name="worker_complete_confirm_title">Mark the job as completed?</string>
-    <string name="worker_complete_confirm_body">Only do this when the work is finished and the customer is satisfied.</string>
+    <string name="worker_complete_confirm_body">Only do this when the work is finished and the student is satisfied.</string>
     <string name="worker_cancel">Not now</string>
     <string name="worker_code_title">Enter the start code</string>
-    <string name="worker_code_body">Ask the customer for the 4-digit code shown in their app.</string>
-    <string name="worker_code_error">That code doesn\'t match. Please check with the customer.</string>
+    <string name="worker_code_body">Ask the student for the 4-digit code shown in their app.</string>
+    <string name="worker_code_error">That code doesn\'t match. Please check with the student.</string>
     <string name="worker_job_status_changed">This job changed. Showing the latest status.</string>
     <string name="worker_done_accept">Job accepted</string>
     <string name="worker_done_decline">Request declined</string>
-    <string name="worker_done_trip">Customer notified that you\'re on your way</string>
+    <string name="worker_done_trip">Student notified that you\'re on your way</string>
     <string name="worker_done_start">Job started</string>
     <string name="worker_done_complete">Job completed. Well done!</string>
 
@@ -143,18 +143,18 @@
     <string name="worker_badge_action_needed">Action needed</string>
     <!-- Work location on the profile form -->
     <string name="worker_form_location">Work location (optional)</string>
-    <string name="worker_form_location_body">Lets customers see how far you are. Only an approximate point (about 1 km) is saved.</string>
+    <string name="worker_form_location_body">Lets students see how far you are. Only an approximate point (about 1 km) is saved.</string>
     <string name="worker_form_location_use">Use my current location</string>
     <string name="worker_form_location_update">Update to my current location</string>
     <string name="worker_form_location_set">Work location set</string>
     <string name="worker_form_location_remove">Remove</string>
     <string name="worker_form_location_denied">Location permission was refused. You can try again.</string>
-    <string name="worker_form_location_blocked">Location is turned off for Sahyog. Allow it in Settings.</string>
+    <string name="worker_form_location_blocked">Location is turned off for HostelFix. Allow it in Settings.</string>
     <string name="worker_form_location_settings">Open settings</string>
     <string name="worker_form_location_off">Your phone\'s location is switched off. Turn it on and try again.</string>
     <string name="worker_form_location_unavailable">Couldn\'t find your location. Please try again.</string>
-    <string name="worker_home_rating_title">Your rating from customers</string>
-    <string name="worker_job_review_title">Customer\'s rating</string>
+    <string name="worker_home_rating_title">Your rating from students</string>
+    <string name="worker_job_review_title">Student\'s rating</string>
     <string name="worker_job_directions">Directions</string>
     <string name="worker_job_directions_unavailable">No maps app found to show directions.</string>
 

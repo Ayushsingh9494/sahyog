@@ -1,5 +1,6 @@
 package com.sahyog.feature.worker.job
 
+import com.sahyog.core.model.PAYMENTS_ENABLED
 import androidx.compose.ui.Alignment
 import com.sahyog.core.model.PaymentMethod
 import com.sahyog.core.designsystem.component.SahyogSuccessCheck
@@ -141,7 +142,7 @@ fun JobDetailScreen(
             )
         },
         bottomBar = {
-            if (ready != null && ready.actions.isNotEmpty()) {
+            if (ready != null && ready.visibleActions().isNotEmpty()) {
                 ActionBar(
                     state = ready,
                     onAccept = viewModel::onAccept,
@@ -240,7 +241,7 @@ private fun JobDetail(state: JobDetailUiState.Ready, modifier: Modifier) {
                 }
             }
         }
-        if (job.status == BookingStatus.Completed) {
+        if (PAYMENTS_ENABLED && job.status == BookingStatus.Completed) {
             item(key = "payment") { JobPaymentCard(job, Modifier.animateItem()) }
         }
         job.review?.let { review ->
@@ -270,12 +271,14 @@ private fun JobDetail(state: JobDetailUiState.Ready, modifier: Modifier) {
                         formatRupees(job.price) + priceUnitSuffix(job.priceUnit),
                     )
                     DetailRow(stringResource(R.string.worker_job_when), jobWhen(job, state.today))
-                    DetailRow(
+                    if (PAYMENTS_ENABLED) {
+                        DetailRow(
                         stringResource(R.string.worker_job_payment),
                         stringResource(
                             if (job.payment.method == PaymentMethod.Online) R.string.worker_job_payment_online else R.string.worker_job_payment_cash,
                         ),
                     )
+                    }
                     DetailRow(stringResource(R.string.worker_job_address), job.address)
                     job.note?.let { DetailRow(stringResource(R.string.worker_job_note), it) }
                 }
@@ -329,7 +332,7 @@ private fun ActionBar(
                 .navigationBarsPadding()
                 .padding(horizontal = SahyogSpacing.screenGutter, vertical = SahyogSpacing.md),
         ) {
-            val actions = state.actions
+            val actions = state.visibleActions()
             if (JobAction.Decline in actions) {
                 SahyogOutlinedButton(
                     text = stringResource(R.string.worker_job_decline),
@@ -429,6 +432,10 @@ private fun DetailRow(label: String, value: String) {
         Text(value, style = SahyogTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
     }
 }
+
+/** Cash is only recorded while payments are part of the app. */
+private fun JobDetailUiState.Ready.visibleActions(): Set<JobAction> =
+    if (PAYMENTS_ENABLED) actions else actions - JobAction.CashReceived
 
 private fun JobAction.doneRes(): Int = when (this) {
     JobAction.Accept -> R.string.worker_done_accept

@@ -72,7 +72,7 @@ class RazorpayCheckout @Inject constructor() : PaymentCheckout, PaymentResultWit
     }
 
     private fun PaymentOrder.toOptions(phoneNumber: String?) = JSONObject().apply {
-        put("name", "Sahyog")
+        put("name", "HostelFix")
         put("description", description)
         put("order_id", orderId)
         put("currency", "INR")

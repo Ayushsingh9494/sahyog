@@ -1,5 +1,6 @@
 package com.sahyog.feature.booking.component
 
+import com.sahyog.core.model.PAYMENTS_ENABLED
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -87,7 +88,7 @@ internal fun BookingCard(
                 )
             }
             Spacer(Modifier.width(SahyogSpacing.sm))
-            if (booking.isPaymentDue) {
+            if (PAYMENTS_ENABLED && booking.isPaymentDue) {
                 SahyogStatusBadge(text = stringResource(R.string.booking_badge_to_pay), tone = StatusTone.Warning)
             } else if (awaitingReview) {
                 // A nudge to rate replaces "Completed": the status is already clear from "Past".

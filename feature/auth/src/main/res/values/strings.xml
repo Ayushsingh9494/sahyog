@@ -1,13 +1,13 @@
 <resources>
     <!-- Welcome -->
-    <string name="auth_welcome_title">Skilled help, right in your neighbourhood</string>
-    <string name="auth_welcome_subtitle">Book trusted electricians, plumbers, carpenters and more from a cooperative of local professionals.</string>
-    <string name="auth_welcome_point_verified_title">Verified professionals</string>
-    <string name="auth_welcome_point_verified_body">Every worker is checked by the cooperative before taking jobs.</string>
-    <string name="auth_welcome_point_fair_title">Fair, transparent pricing</string>
-    <string name="auth_welcome_point_fair_body">See the price before you book. No hidden charges.</string>
-    <string name="auth_welcome_point_coop_title">Owned by the community</string>
-    <string name="auth_welcome_point_coop_body">Workers are members, not gig numbers. More of what you pay reaches them.</string>
+    <string name="auth_welcome_title">Hostel problems, tracked and fixed</string>
+    <string name="auth_welcome_subtitle">Raise a complaint about electricity, plumbing, furniture, cleaning and more, and follow it until it is resolved.</string>
+    <string name="auth_welcome_point_verified_title">Verified technicians</string>
+    <string name="auth_welcome_point_verified_body">Every technician is approved by the hostel warden before taking complaints.</string>
+    <string name="auth_welcome_point_fair_title">Live resolution updates</string>
+    <string name="auth_welcome_point_fair_body">See when your complaint is accepted, on the way, in progress and resolved.</string>
+    <string name="auth_welcome_point_coop_title">Feedback that counts</string>
+    <string name="auth_welcome_point_coop_body">Rate every fix, so the warden knows how well complaints are handled.</string>
     <string name="auth_welcome_cta">Get started</string>
 
     <!-- Phone -->

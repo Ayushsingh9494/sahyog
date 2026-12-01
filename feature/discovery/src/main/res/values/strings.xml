@@ -2,43 +2,43 @@
     <!-- Home -->
     <string name="discovery_home_greeting">Namaste, %1$s</string>
     <string name="discovery_home_greeting_no_name">Namaste</string>
-    <string name="discovery_home_subtitle">What do you need help with today?</string>
+    <string name="discovery_home_subtitle">What needs fixing in your hostel today?</string>
     <string name="discovery_home_services">Services</string>
-    <string name="discovery_home_top_rated">Top-rated workers</string>
+    <string name="discovery_home_top_rated">Top-rated technicians</string>
     <string name="discovery_home_error_title">Couldn\'t load services</string>
     <string name="discovery_home_empty_title">No services listed yet</string>
-    <string name="discovery_home_empty_message">The cooperative hasn\'t listed any services yet. Pull down to check again.</string>
+    <string name="discovery_home_empty_message">The warden hasn\'t listed any services yet. Pull down to check again.</string>
 
     <!-- Search -->
     <string name="discovery_search_title">Search</string>
-    <string name="discovery_search_hint">Search for a service or worker</string>
+    <string name="discovery_search_hint">Search for a service or technician</string>
     <string name="discovery_search_clear">Clear search</string>
     <string name="discovery_search_browse">Browse by category</string>
     <string name="discovery_search_no_results_title">No results for “%1$s”</string>
     <string name="discovery_search_no_results_message">Try another word, such as “plumber” or “नल”.</string>
     <plurals name="discovery_search_result_count">
-        <item quantity="one">%d worker found</item>
-        <item quantity="other">%d workers found</item>
+        <item quantity="one">%d technician found</item>
+        <item quantity="other">%d technicians found</item>
     </plurals>
 
     <!-- Category -->
     <string name="discovery_category_available_now">Available now</string>
     <plurals name="discovery_category_worker_count">
-        <item quantity="one">%d worker</item>
-        <item quantity="other">%d workers</item>
+        <item quantity="one">%d technician</item>
+        <item quantity="other">%d technicians</item>
     </plurals>
     <string name="discovery_category_none_available_title">No one is free right now</string>
-    <string name="discovery_category_none_available_message">Workers in this category are busy. Check back soon, or see everyone.</string>
-    <string name="discovery_category_show_all">Show all workers</string>
-    <string name="discovery_category_empty_title">No workers here yet</string>
-    <string name="discovery_category_empty_message">The cooperative is adding workers for this service.</string>
+    <string name="discovery_category_none_available_message">Technicians in this category are busy. Check back soon, or see everyone.</string>
+    <string name="discovery_category_show_all">Show all technicians</string>
+    <string name="discovery_category_empty_title">No technicians here yet</string>
+    <string name="discovery_category_empty_message">The warden is adding technicians for this service.</string>
 
     <!-- Shared -->
     <string name="discovery_not_found_title">No longer available</string>
     <string name="discovery_not_found_message">This listing has been removed.</string>
 
     <!-- Worker profile -->
-    <string name="discovery_worker_verified">Verified by cooperative</string>
+    <string name="discovery_worker_verified">Verified by hostel</string>
     <string name="discovery_worker_busy">Busy right now</string>
     <string name="discovery_worker_rating">Rating</string>
     <string name="discovery_worker_jobs">Jobs done</string>
@@ -55,15 +55,15 @@
     <string name="discovery_worker_price_note">Prices are starting rates. The final price is agreed before work begins.</string>
     <!-- Screen-reader text for a stat cell, e.g. "Jobs done: 486" -->
     <string name="discovery_worker_stat_description">%1$s: %2$s</string>
-    <string name="discovery_worker_book">Book now</string>
+    <string name="discovery_worker_book">Raise complaint</string>
 
     <!-- Location -->
     <string name="discovery_home_near_you">Near you</string>
-    <string name="discovery_location_title">See workers near you</string>
-    <string name="discovery_location_body">Share your approximate location to see how far each worker is. It stays on your phone.</string>
+    <string name="discovery_location_title">See technicians near you</string>
+    <string name="discovery_location_body">Share your approximate location to see how far each technician is. It stays on your phone.</string>
     <string name="discovery_location_use">Use my location</string>
     <string name="discovery_location_denied">Without location we can\'t show distances. You can still browse everyone by rating.</string>
-    <string name="discovery_location_blocked">Location is turned off for Sahyog. Allow it in Settings to see distances.</string>
+    <string name="discovery_location_blocked">Location is turned off for HostelFix. Allow it in Settings to see distances.</string>
     <string name="discovery_location_settings">Open settings</string>
     <string name="discovery_location_off">Your phone\'s location is switched off. Turn it on and try again.</string>
     <string name="discovery_location_unavailable">We couldn\'t find your location just now. Please try again.</string>

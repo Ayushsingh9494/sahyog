@@ -2,6 +2,9 @@ package com.sahyog.core.model
 
 import java.time.Instant
 
+/** Payment screens are shown only when true (HostelFix: complaints are free, so off). */
+const val PAYMENTS_ENABLED = false
+
 /** How the customer means to pay, chosen when booking. Payment happens after the job. */
 enum class PaymentMethod {
     /** Cash (or any direct payment) to the worker, who confirms it in the app. */

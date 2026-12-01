@@ -1,13 +1,13 @@
 <resources>
     <!-- Brand name: identical in every language. -->
-    <string name="app_name" translatable="false">Sahyog</string>
+    <string name="app_name" translatable="false">HostelFix</string>
 
     <!-- Bottom navigation -->
     <string name="tab_home">Home</string>
     <string name="tab_search">Search</string>
-    <string name="tab_bookings">Bookings</string>
+    <string name="tab_bookings">Complaints</string>
     <string name="tab_account">Account</string>
-    <string name="tab_jobs">Jobs</string>
+    <string name="tab_jobs">Tasks</string>
     <string name="tab_schedule">Schedule</string>
     <string name="tab_earnings">Earnings</string>
 
@@ -20,5 +20,5 @@
     <string name="app_profile_unavailable_sign_out">Sign out</string>
     <string name="tab_overview">Overview</string>
     <string name="tab_verify">Verify</string>
-    <string name="tab_workers">Workers</string>
+    <string name="tab_workers">Technicians</string>
 </resources>

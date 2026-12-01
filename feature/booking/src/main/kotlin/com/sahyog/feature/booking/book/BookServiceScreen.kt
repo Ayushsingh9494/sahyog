@@ -1,5 +1,6 @@
 package com.sahyog.feature.booking.book
 
+import com.sahyog.core.model.PAYMENTS_ENABLED
 import com.sahyog.core.model.PaymentMethod
 import com.sahyog.core.designsystem.component.SahyogSelectableCard
 import androidx.compose.material3.Icon
@@ -262,7 +263,7 @@ private fun BookingForm(form: BookServiceUiState.Form, actions: BookServiceActio
                 )
             }
         }
-        if (form.onlinePaymentEnabled) {
+        if (PAYMENTS_ENABLED && form.onlinePaymentEnabled) {
             item(key = "payment") {
                 Section(stringResource(R.string.booking_book_payment)) {
                     PaymentChoice(form.paymentMethod, actions.onPaymentMethodSelect)

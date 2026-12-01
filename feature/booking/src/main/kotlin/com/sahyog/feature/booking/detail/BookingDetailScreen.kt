@@ -1,5 +1,6 @@
 package com.sahyog.feature.booking.detail
 
+import com.sahyog.core.model.PAYMENTS_ENABLED
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
@@ -218,7 +219,7 @@ private fun BookingDetail(
     ) {
         item(key = "status") { StatusCard(booking, Modifier.animateItem()) }
         // Paying comes first once the job is done; a paid booking still shows its receipt.
-        if (booking.status == BookingStatus.Completed) {
+        if (PAYMENTS_ENABLED && booking.status == BookingStatus.Completed) {
             item(key = "payment") {
                 Box(Modifier.animateItem()) { PaymentCard(booking, state.payment, onPayOnline) }
             }
@@ -503,7 +504,9 @@ private fun DetailsSection(booking: Booking, today: LocalDate, onWorkerClick: (S
                     formatRupees(booking.price) + priceUnitSuffix(booking.priceUnit),
                 )
                 DetailRow(stringResource(R.string.booking_detail_when), bookingWhen(booking, today))
-                DetailRow(stringResource(R.string.booking_detail_payment), paymentMethodLabel(booking.payment.method))
+                if (PAYMENTS_ENABLED) {
+                    DetailRow(stringResource(R.string.booking_detail_payment), paymentMethodLabel(booking.payment.method))
+                }
                 DetailRow(stringResource(R.string.booking_detail_address), booking.address)
                 if (booking.location != null) {
                     DetailRow(stringResource(R.string.booking_detail_pin), stringResource(R.string.booking_detail_pin_value))

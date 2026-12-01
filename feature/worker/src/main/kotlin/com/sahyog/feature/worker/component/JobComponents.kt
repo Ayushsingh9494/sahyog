@@ -1,5 +1,6 @@
 package com.sahyog.feature.worker.component
 
+import com.sahyog.core.model.PAYMENTS_ENABLED
 import com.sahyog.core.designsystem.component.StatusTone
 import com.sahyog.core.model.isPaymentDue
 import androidx.compose.foundation.layout.Arrangement
@@ -73,7 +74,7 @@ internal fun JobCard(
             }
             Spacer(Modifier.width(SahyogSpacing.sm))
             Column(horizontalAlignment = Alignment.End) {
-                if (job.isPaymentDue) {
+                if (PAYMENTS_ENABLED && job.isPaymentDue) {
                     SahyogStatusBadge(text = stringResource(R.string.worker_badge_to_collect), tone = StatusTone.Warning)
                 } else {
                     SahyogStatusBadge(text = bookingStatusLabel(job.status), tone = bookingStatusTone(job.status))

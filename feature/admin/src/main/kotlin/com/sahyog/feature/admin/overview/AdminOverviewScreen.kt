@@ -1,5 +1,6 @@
 package com.sahyog.feature.admin.overview
 
+import com.sahyog.core.model.PAYMENTS_ENABLED
 import com.sahyog.core.ui.catalog.formatRupees
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -190,7 +191,7 @@ private fun Dashboard(state: AdminOverviewUiState.Ready, onOpenQueue: () -> Unit
             )
         }
 
-        item(key = "payments") {
+        if (PAYMENTS_ENABLED) item(key = "payments") {
             StatGrid(
                 title = stringResource(R.string.admin_section_payments),
                 tiles = listOf(

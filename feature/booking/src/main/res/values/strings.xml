@@ -1,45 +1,45 @@
 <resources>
     <!-- Book a service -->
-    <string name="booking_book_title">Book a service</string>
-    <string name="booking_book_service">Choose a service</string>
+    <string name="booking_book_title">Raise a complaint</string>
+    <string name="booking_book_service">Choose the problem</string>
     <string name="booking_book_day">Pick a day</string>
     <string name="booking_book_time">Pick a time</string>
     <string name="booking_book_time_none_left">No times left on this day. Please pick another day.</string>
-    <string name="booking_book_address">Address</string>
-    <string name="booking_book_address_label">House no., street and area</string>
-    <string name="booking_book_address_hint">So the worker can find you. At least 10 characters.</string>
-    <string name="booking_book_note_label">Note for the worker (optional)</string>
+    <string name="booking_book_address">Your room</string>
+    <string name="booking_book_address_label">Room no., block and hostel</string>
+    <string name="booking_book_address_hint">So the technician can find you. At least 10 characters.</string>
+    <string name="booking_book_note_label">Note for the technician (optional)</string>
     <string name="booking_book_note_hint">e.g. Ring the bell twice, the fan is in the bedroom</string>
-    <string name="booking_book_confirm">Confirm booking</string>
+    <string name="booking_book_confirm">Submit complaint</string>
     <string name="booking_book_price_note">Starting price</string>
-    <string name="booking_book_success">Booking requested</string>
-    <string name="booking_error_slot_taken">That time was just booked by someone else. Please pick another.</string>
+    <string name="booking_book_success">Complaint raised</string>
+    <string name="booking_error_slot_taken">That time was just taken by someone else. Please pick another.</string>
     <string name="booking_error_slot_unavailable">That time is no longer available. Please pick another.</string>
-    <string name="booking_error_worker_gone">This worker is no longer taking bookings.</string>
+    <string name="booking_error_worker_gone">This technician is no longer taking complaints.</string>
 
     <!-- Bookings list -->
-    <string name="booking_list_title">Bookings</string>
+    <string name="booking_list_title">Complaints</string>
     <string name="booking_tab_upcoming">Upcoming</string>
     <string name="booking_tab_past">Past</string>
-    <string name="booking_list_empty_upcoming_title">No upcoming bookings</string>
-    <string name="booking_list_empty_upcoming_message">Book a trusted worker from the cooperative in a few taps.</string>
-    <string name="booking_list_empty_past_title">No past bookings yet</string>
-    <string name="booking_list_empty_past_message">Completed and cancelled bookings will appear here.</string>
+    <string name="booking_list_empty_upcoming_title">No upcoming complaints</string>
+    <string name="booking_list_empty_upcoming_message">Raise a complaint and a verified technician will fix it.</string>
+    <string name="booking_list_empty_past_title">No past complaints yet</string>
+    <string name="booking_list_empty_past_message">Completed and cancelled complaints will appear here.</string>
     <string name="booking_list_find_service">Find a service</string>
     <!-- e.g. "Tomorrow · 11 AM – 1 PM" -->
     <string name="booking_when">%1$s · %2$s</string>
 
     <!-- Booking detail -->
-    <string name="booking_detail_title">Booking %1$s</string>
+    <string name="booking_detail_title">Complaint %1$s</string>
     <string name="booking_detail_requested">Waiting for %1$s to accept</string>
-    <string name="booking_detail_accepted">%1$s accepted your booking</string>
+    <string name="booking_detail_accepted">%1$s accepted your complaint</string>
     <string name="booking_detail_en_route">%1$s is on the way</string>
     <string name="booking_detail_in_progress">Work in progress</string>
     <string name="booking_detail_completed">Job completed</string>
-    <string name="booking_detail_cancelled">This booking was cancelled</string>
-    <string name="booking_detail_rejected">%1$s couldn\'t take this booking</string>
+    <string name="booking_detail_cancelled">This complaint was cancelled</string>
+    <string name="booking_detail_rejected">%1$s couldn\'t take this complaint</string>
     <string name="booking_detail_expired">This request expired before it was accepted</string>
-    <string name="booking_detail_requested_body">Workers usually respond within a few minutes. This page updates by itself.</string>
+    <string name="booking_detail_requested_body">Technicians usually respond within a few minutes. This page updates by itself.</string>
     <string name="booking_start_code">Start code</string>
     <string name="booking_start_code_body">Share this code with %1$s only when they arrive. They need it to start the job.</string>
     <!-- Screen reader: reads the code digit by digit, e.g. "Start code 4 8 2 1" -->
@@ -52,12 +52,12 @@
     <string name="booking_detail_address">Address</string>
     <string name="booking_detail_note">Note</string>
     <string name="booking_detail_view_profile">View profile</string>
-    <string name="booking_cancel">Cancel booking</string>
-    <string name="booking_cancel_confirm_title">Cancel this booking?</string>
+    <string name="booking_cancel">Withdraw complaint</string>
+    <string name="booking_cancel_confirm_title">Cancel this complaint?</string>
     <string name="booking_cancel_confirm_body">%1$s will be told you no longer need this visit.</string>
-    <string name="booking_cancel_keep">Keep booking</string>
-    <string name="booking_cancelled_message">Booking cancelled</string>
-    <string name="booking_cancel_not_allowed">This booking can\'t be cancelled any more. Please contact the cooperative.</string>
+    <string name="booking_cancel_keep">Keep complaint</string>
+    <string name="booking_cancelled_message">Complaint cancelled</string>
+    <string name="booking_cancel_not_allowed">This complaint can\'t be cancelled any more. Please contact the warden.</string>
     <string name="booking_step_requested">Requested</string>
     <string name="booking_step_accepted">Accepted</string>
     <string name="booking_step_en_route">On the way</string>
@@ -66,7 +66,7 @@
 
     <!-- Reviews -->
     <string name="booking_review_title">How was %1$s\'s work?</string>
-    <string name="booking_review_body">Your rating helps other customers choose, and helps the cooperative support its members. Only your first name is shown with it.</string>
+    <string name="booking_review_body">Your feedback helps the warden see how well complaints are resolved. Only your first name is shown with it.</string>
     <string name="booking_review_pick_stars">Tap a star to rate</string>
     <string name="booking_review_comment_label">Comment (optional)</string>
     <string name="booking_review_comment_counter">%1$d/%2$d</string>
@@ -75,7 +75,7 @@
     <string name="booking_review_yours">Your rating</string>
     <string name="booking_review_to_rate">Rate</string>
     <string name="booking_reviewed_message">Thanks for your rating</string>
-    <string name="booking_error_review_closed">This booking can\'t be rated any more.</string>
+    <string name="booking_error_review_closed">This complaint can\'t be rated any more.</string>
     <string name="booking_error_review_invalid">Pick 1 to 5 stars, and keep the comment under 500 characters.</string>
 
     <!-- Map pin -->
@@ -83,9 +83,9 @@
     <string name="booking_book_pin_set">Pinned on map</string>
     <string name="booking_book_pin_change">Change</string>
     <string name="booking_book_pin_remove">Remove</string>
-    <string name="booking_book_address_hint_pinned">Add your flat or house number so the worker finds the door.</string>
+    <string name="booking_book_address_hint_pinned">Add your room number so the technician finds the door.</string>
     <string name="booking_detail_pin">Map pin</string>
-    <string name="booking_detail_pin_value">Shared with your worker</string>
+    <string name="booking_detail_pin_value">Shared with your technician</string>
     <string name="booking_map_title">Pick your location</string>
     <string name="booking_map_hint">Move the map to put the pin on your door</string>
     <string name="booking_map_label">Visit address</string>
@@ -101,7 +101,7 @@
     <!-- Payments (after the job) -->
     <string name="booking_book_payment">How will you pay?</string>
     <string name="booking_book_pay_cash">Cash</string>
-    <string name="booking_book_pay_cash_body">Pay the worker when the job is done</string>
+    <string name="booking_book_pay_cash_body">Pay the technician when the job is done</string>
     <string name="booking_book_pay_online">Pay online</string>
     <string name="booking_book_pay_online_body">UPI, netbanking or card, in the app</string>
     <string name="booking_book_pay_after">Either way, you pay only after the job is done.</string>
@@ -122,6 +122,6 @@
     <string name="booking_payment_cancelled">Payment cancelled. Nothing was charged.</string>
     <string name="booking_payment_failed">The payment didn\'t go through. You can try again.</string>
     <string name="booking_error_payment_unavailable">Online payment isn\'t available right now. You can pay in cash.</string>
-    <string name="booking_error_payment_unconfirmed">We couldn\'t confirm this payment. If money was deducted, don\'t pay again: contact the cooperative.</string>
+    <string name="booking_error_payment_unconfirmed">We couldn\'t confirm this payment. If money was deducted, don\'t pay again: contact the warden.</string>
     <string name="booking_badge_to_pay">To pay</string>
 </resources>

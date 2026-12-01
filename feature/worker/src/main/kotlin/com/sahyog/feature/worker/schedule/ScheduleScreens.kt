@@ -1,5 +1,6 @@
 package com.sahyog.feature.worker.schedule
 
+import com.sahyog.core.model.PAYMENTS_ENABLED
 import com.sahyog.core.model.EarningsSummary
 import com.sahyog.core.designsystem.component.animatedCount
 import androidx.compose.ui.unit.dp
@@ -119,7 +120,7 @@ fun EarningsScreen(
                 item(key = "all") {
                     TotalCard(R.string.worker_earnings_all, summary.allTime, summary.allTimeCount, Modifier.fillMaxWidth())
                 }
-                item(key = "split") { PaymentSplit(summary) }
+                if (PAYMENTS_ENABLED) item(key = "split") { PaymentSplit(summary) }
                 item(key = "note") {
                     Text(
                         text = stringResource(R.string.worker_earnings_note),
